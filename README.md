@@ -1,6 +1,6 @@
 # STM32 Custom USB Bootloader & PyQt Host Tool
 
-Một giải pháp Bootloader tùy chỉnh chạy trên **STM32F411 (Black Pill)** sử dụng giao thức **USB Full-Speed (HID/Bulk)** để cập nhật firmware từ máy tính thông qua giao diện người dùng build bằng **PyQt5**.
+Một giải pháp Bootloader tùy chỉnh chạy trên **STM32F411 (Black Pill)** sử dụng giao thức **USB Full-Speed (HID/Bulk)** để cập nhật firmware từ máy tính thông qua giao diện người dùng build bằng **PyQt6**.
 
 ## 🏗 Project Overview
 Project này mô phỏng lại cách hoạt động của STM32CubeProgrammer nhưng sử dụng một giao thức truyền nhận dữ liệu tự định nghĩa (Custom Protocol). Nó cho phép:
@@ -16,7 +16,7 @@ Project này mô phỏng lại cách hoạt động của STM32CubeProgrammer nh
 
 ## 🛠 Công nghệ sử dụng
 - **Firmware**: C (STM32 HAL), STM32CubeIDE.
-- **Host App**: Python 3, PySide6, PyUSB
+- **Host App**: Python 3, PyQt6, PyUSB
 - **Hardware**: STM32F411CEU6 (Kit STM32 Black Pill với cổng USB Type-C).
 
 ## 📟 Cấu trúc gói tin (Communication Protocol)
