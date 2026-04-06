@@ -1,0 +1,20 @@
+# macOS system files
+.DS_Store
+
+# STM32 build files
+/Firmware/Debug/
+/Firmware/Release/
+*.o
+*.d
+*.elf
+*.list
+*.map
+*.hex
+*.bin
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
